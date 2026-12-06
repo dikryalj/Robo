@@ -19,14 +19,23 @@
   <div class="page-shell">
     <header class="site-header">
       <div class="identity">
-        <img
-          src="assets/robot.png"
-          alt="Maskot robot dkkk_z"
-          width="523"
-          height="716"
-          class="avatar"
-          fetchpriority="high"
-        >
+        <div class="mascot-stage">
+          <button
+            type="button"
+            id="robo-interact-btn"
+            class="robo-trigger"
+            aria-label="Ganti aksi animasi Robo dan Meng Oren"
+          >
+            <canvas
+              id="robo-canvas"
+              class="robo-canvas"
+              width="260"
+              height="220"
+              aria-hidden="true"
+            ></canvas>
+          </button>
+          <span id="robo-status-label" class="sr-only">Robo menyapa: Halo!</span>
+        </div>
         <div class="identity-copy">
           <p class="handle" id="profile-handle">@dkkk_z</p>
           <h1 class="site-title" id="profile-name">Katalog Repo &amp; Situs @dkkk_z</h1>
@@ -116,6 +125,7 @@
   <div class="sr-only" id="live-status" aria-live="polite"></div>
 
   <script src="data/links.js"></script>
+  <script src="robo-stage.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

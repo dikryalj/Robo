@@ -127,18 +127,41 @@ button:disabled {
 .identity {
   display: flex;
   align-items: flex-start;
-  gap: 14px;
+  gap: 16px;
 }
 
-.avatar {
-  width: 60px;
-  height: 82px;
+.mascot-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   flex-shrink: 0;
-  object-fit: contain;
+  width: 132px;
+}
+
+.robo-trigger {
+  display: block;
+  padding: 0;
+  width: 132px;
+  height: 112px;
   background: var(--surface);
   border: 2px solid var(--ink);
   border-radius: var(--radius-md);
-  padding: 6px;
+  overflow: hidden;
+  transition: transform 0.14s ease;
+}
+
+.robo-trigger:hover {
+  transform: translateY(-1px);
+}
+
+.robo-trigger:active {
+  transform: translateY(1px);
+}
+
+.robo-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .identity-copy {
@@ -606,7 +629,8 @@ button:disabled {
 
   .btn,
   .filter-btn,
-  .archive-card {
+  .archive-card,
+  .robo-trigger {
     transition: none;
   }
 }
