@@ -13,8 +13,32 @@ window.BIO_PROFILE = {
 
 window.BIO_ITEMS = [
   {
-    id: "recent-design",
+    id: "hyperframes",
     featured: true,
+    episode: "Repo #1 · Seri Design AI",
+    category: "Video & Motion",
+    title: "HyperFrames",
+    subtitle: "heygen-com/hyperframes",
+    url: "https://github.com/heygen-com/hyperframes",
+    actionLabel: "Buka repo GitHub",
+    description: "Framework open-source (Apache 2.0) untuk mengubah halaman HTML, CSS, JS, dan animasi jadi video MP4 deterministik lewat CLI atau AI coding agent (Antigravity & Claude Code).",
+    command: "npx skills add heygen-com/hyperframes"
+  },
+  {
+    id: "rembg",
+    featured: false,
+    episode: "Repo #2 · Seri Design AI (23.59)",
+    category: "Design with AI",
+    title: "rembg",
+    subtitle: "danielgatis/rembg",
+    url: "https://github.com/danielgatis/rembg",
+    actionLabel: "Buka repo GitHub",
+    description: "Tool open-source (MIT) berbasis Python & CLI untuk menghapus background gambar secara lokal 100% gratis tanpa limit dan tanpa watermark (satuan, satu folder, atau HTTP server).",
+    command: 'pip install "rembg[cpu,cli]"'
+  },
+  {
+    id: "recent-design",
+    featured: false,
     episode: "Hari #4 · Design with AI",
     category: "Design with AI",
     title: "recent.design",
