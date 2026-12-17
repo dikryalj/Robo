@@ -13,154 +13,93 @@ window.BIO_PROFILE = {
 
 window.BIO_ITEMS = [
   {
-    id: "serena",
-    featured: true,
-    episode: "Video Robo #5",
-    category: "Claude Code & Workflow",
-    title: "Serena",
-    subtitle: "oraios/serena",
-    url: "https://github.com/oraios/serena",
-    actionLabel: "Buka repo GitHub",
-    description: "Toolkit coding agent berbasis Language Server Protocol (LSP) & MCP untuk membaca dan mengedit kode pada level simbol secara presisi dan hemat token."
-  },
-  {
-    id: "openclaw",
-    featured: false,
-    episode: "Video Robo #10 · Robo Dialog",
-    category: "AI Agent & Gateway",
-    title: "OpenClaw",
-    subtitle: "openclaw/openclaw",
-    url: "https://github.com/openclaw/openclaw",
-    actionLabel: "Buka repo GitHub",
-    description: "Gateway asisten AI pribadi 24/7 yang jalan lokal di mesin kamu sendiri, terhubung ke WhatsApp, Telegram, Discord, Slack, dan bebas pilih model (Claude, Gemini, GPT, atau Ollama).",
-    command: "npm install -g openclaw"
-  },
-  {
-    id: "rea",
-    featured: false,
-    episode: "Video Robo #9 · Robo Retro",
-    category: "Reverse Engineering & MCP",
-    title: "REA",
-    subtitle: "morluto/rea",
-    url: "https://github.com/morluto/rea",
-    actionLabel: "Buka repo GitHub",
-    description: "Agen reverse engineering otomatis berbasis MCP untuk membongkar cara kerja aplikasi, menganalisis binary/AST, dan memahami arsitektur tanpa source code."
-  },
-  {
-    id: "tiktok-viral-hooks",
-    featured: false,
-    episode: "Video Robo #8 · Robo Retro",
-    category: "Konten & Retensi",
-    title: "tiktok-viral-hooks",
-    subtitle: "shixinzhang/tiktok-viral-hooks",
-    url: "https://github.com/shixinzhang/tiktok-viral-hooks",
-    actionLabel: "Buka repo GitHub",
-    description: "Dataset dan kerangka analisis hook 3 detik pertama untuk video pendek (TikTok, Reels, Shorts) guna meningkatkan retensi awal penonton."
-  },
-  {
-    id: "browser-use",
-    featured: false,
-    episode: "Video Robo #7",
-    category: "AI Agent & Otomasi",
-    title: "Browser Use",
-    subtitle: "browser-use/browser-use",
-    url: "https://github.com/browser-use/browser-use",
-    actionLabel: "Buka repo GitHub",
-    description: "Framework open-source agar agen AI bisa mengontrol browser sungguhan secara otonom: klik tombol, isi form, login, dan ambil data web.",
-    command: "pip install browser-use"
-  },
-  {
-    id: "repomix",
-    featured: false,
-    episode: "Video Robo #6",
-    category: "Hemat Token & Review",
-    title: "Repomix",
-    subtitle: "yamadashy/repomix",
-    url: "https://github.com/yamadashy/repomix",
-    actionLabel: "Buka repo GitHub",
-    description: "Mengemas seluruh repository atau codebase menjadi satu file (XML/Markdown/Plain Text) yang rapi dan ramah konteks LLM.",
-    command: "npx repomix"
-  },
-  {
-    id: "firecrawl",
-    featured: false,
-    episode: "Video Robo #4",
-    category: "AI Agent & Otomasi",
-    title: "Firecrawl",
-    subtitle: "firecrawl/firecrawl",
-    url: "https://github.com/firecrawl/firecrawl",
-    actionLabel: "Buka repo GitHub",
-    description: "API dan crawler open-source untuk mengubah website dinamis menjadi Markdown atau data terstruktur yang siap dikonsumsi LLM/RAG."
-  },
-  {
-    id: "context-mode",
-    featured: false,
-    episode: "Video Robo #3",
-    category: "Hemat Token & Review",
-    title: "Context Mode",
-    subtitle: "mksglu/context-mode",
-    url: "https://github.com/mksglu/context-mode",
-    actionLabel: "Buka repo GitHub",
-    description: "Server MCP sandbox untuk menyaring dan memadatkan output tool/log besar agar context window AI coding agent tidak cepat penuh."
-  },
-  {
-    id: "context7",
-    featured: false,
-    episode: "Video Robo #2",
-    category: "Claude Code & Workflow",
-    title: "Context7",
-    subtitle: "upstash/context7",
-    url: "https://github.com/upstash/context7",
-    actionLabel: "Buka repo GitHub",
-    description: "Server MCP dari Upstash yang menyuntikkan dokumentasi library dan API versi terbaru secara real-time langsung ke prompt AI coding."
-  },
-  {
-    id: "hindsight",
-    featured: false,
-    episode: "Video Robo #1 · 3 Repo Agent",
-    category: "AI Agent & Gateway",
-    title: "Hindsight",
-    subtitle: "hindsightai/hindsight",
-    url: "https://github.com/hindsightai/hindsight",
-    actionLabel: "Buka repo GitHub",
-    description: "Sistem memori adaptif yang menyimpan pengalaman dan membentuk pola pikir agent agar makin pintar dari waktu ke waktu.",
-    command: "npx skills add hindsightai/hindsight --skill hindsight-docs"
-  },
-  {
-    id: "sellbird",
-    featured: false,
-    episode: "Video Robo #1 · 3 Repo Agent",
-    category: "AI Agent & Otomasi",
-    title: "Sellbird",
-    subtitle: "ethanplusai/sellbird",
-    url: "https://github.com/ethanplusai/sellbird",
-    actionLabel: "Buka repo GitHub",
-    description: "Platform sales outbound otomatis yang berjalan langsung menggunakan langganan Claude atau ChatGPT yang sudah dimiliki.",
-    command: "git clone https://github.com/ethanplusai/sellbird.git"
-  },
-  {
-    id: "archify",
-    featured: false,
-    episode: "Video Robo #1 · 3 Repo Agent",
-    category: "Design with AI",
-    title: "Archify",
-    subtitle: "tt-a1i/archify",
-    url: "https://github.com/tt-a1i/archify",
-    actionLabel: "Buka repo GitHub",
-    description: "Menyulap ide, rencana, atau arsitektur codebase menjadi 10 jenis diagram interaktif HTML.",
-    command: "npx skills add archify.si --skill archify"
-  },
-  {
     id: "hyperframes",
-    featured: false,
-    episode: "Repo #1 · Seri Design AI",
+    featured: true,
+    episode: "Shorts Terbaru · Video Robo Retro",
     category: "Video & Motion",
     title: "HyperFrames",
     subtitle: "heygen-com/hyperframes",
     url: "https://github.com/heygen-com/hyperframes",
     actionLabel: "Buka repo GitHub",
-    description: "Framework open-source (Apache 2.0) untuk mengubah halaman HTML, CSS, JS, dan animasi jadi video MP4 deterministik lewat CLI atau AI coding agent (Antigravity & Claude Code).",
+    description: "Framework open-source (Apache 2.0) dari HeyGen untuk mengubah halaman HTML, CSS, JS, dan animasi jadi video MP4 deterministik lewat CLI, Studio gratis, atau AI coding agent (Claude Code, Codex, Cursor, Gemini CLI).",
     command: "npx skills add heygen-com/hyperframes"
+  },
+  {
+    id: "context-mode",
+    featured: false,
+    episode: "Shorts · Video Robo Retro",
+    category: "Hemat Token & Review",
+    title: "Context Mode",
+    subtitle: "mksglu/context-mode",
+    url: "https://github.com/mksglu/context-mode",
+    actionLabel: "Buka repo GitHub",
+    description: "Plugin gratis dan lokal (zero telemetry) yang menahan output tool berat di sandbox + indeks SQLite FTS5 sehingga konteks AI coding agent lebih hemat hingga 99%."
+  },
+  {
+    id: "openui",
+    featured: false,
+    episode: "Shorts · Video Robo Retro",
+    category: "Design with AI",
+    title: "OpenUI",
+    subtitle: "thesysdev/openui",
+    url: "https://github.com/thesysdev/openui",
+    actionLabel: "Buka repo GitHub",
+    description: "Generative UI open-source (MIT) dari Thesys yang mengubah jawaban teks AI langsung menjadi komponen UI interaktif secara real-time."
+  },
+  {
+    id: "opencli",
+    featured: false,
+    episode: "Shorts & Long · Video Robo Retro",
+    category: "Claude Code & Workflow",
+    title: "OpenCLI",
+    subtitle: "jackwener/OpenCLI",
+    url: "https://github.com/jackwener/OpenCLI",
+    actionLabel: "Buka repo GitHub",
+    description: "Alat untuk menjadikan website dan aplikasi apa pun sebagai perintah CLI siap pakai bagi AI agent tanpa perlu ribet setup API key."
+  },
+  {
+    id: "hermes-agent",
+    featured: false,
+    episode: "Shorts & Long · Video Robo Retro",
+    category: "Claude Code & Workflow",
+    title: "Hermes Agent",
+    subtitle: "NousResearch/hermes-agent",
+    url: "https://github.com/NousResearch/hermes-agent",
+    actionLabel: "Buka repo GitHub",
+    description: "Agen AI open-source dari Nous Research yang punya memori jangka panjang, terus belajar dari workflow kamu, dan bisa dijalankan otomatis."
+  },
+  {
+    id: "openclaw",
+    featured: false,
+    episode: "Shorts & Long · Video Robo Retro",
+    category: "Claude Code & Workflow",
+    title: "OpenClaw",
+    subtitle: "openclaw/openclaw",
+    url: "https://github.com/openclaw/openclaw",
+    actionLabel: "Buka repo GitHub",
+    description: "Asisten AI personal 24 jam yang terhubung langsung ke WhatsApp, Telegram, Discord, dan alat kerja lain untuk eksekusi tugas otomatis."
+  },
+  {
+    id: "browser-use",
+    featured: false,
+    episode: "Long Video · Top 5 AI Agents",
+    category: "Claude Code & Workflow",
+    title: "Browser-Use",
+    subtitle: "browser-use/browser-use",
+    url: "https://github.com/browser-use/browser-use",
+    actionLabel: "Buka repo GitHub",
+    description: "Framework open-source untuk membuat AI agent mampu mengendalikan browser, klik tombol, isi form, dan riset web secara otomatis."
+  },
+  {
+    id: "rea",
+    featured: false,
+    episode: "Shorts & Long · Video Robo Retro",
+    category: "Claude Code & Workflow",
+    title: "REA (Reverse Engineer Anything)",
+    subtitle: "morluto/rea",
+    url: "https://github.com/morluto/rea",
+    actionLabel: "Buka repo GitHub",
+    description: "Toolkit agentic untuk membantu analisis dan reverse engineering perilaku aplikasi hingga binary secara terstruktur."
   },
   {
     id: "rembg",
@@ -172,7 +111,7 @@ window.BIO_ITEMS = [
     url: "https://github.com/danielgatis/rembg",
     actionLabel: "Buka repo GitHub",
     description: "Tool open-source (MIT) berbasis Python & CLI untuk menghapus background gambar secara lokal 100% gratis tanpa limit dan tanpa watermark (satuan, satu folder, atau HTTP server).",
-    command: 'pip install "rembg[cpu,cli]"'
+    command: "pip install \"rembg[cpu,cli]\""
   },
   {
     id: "recent-design",
@@ -418,5 +357,97 @@ window.BIO_ITEMS = [
     url: "https://github.com/qodo-ai/pr-agent",
     actionLabel: "Buka repo GitHub",
     description: "Alat review Pull Request otomatis untuk merangkum perubahan kode, mendeteksi bug, dan memberi saran perbaikan."
+  },
+  {
+    id: "serena",
+    featured: false,
+    episode: "Video Robo #5",
+    category: "Claude Code & Workflow",
+    title: "Serena",
+    subtitle: "oraios/serena",
+    url: "https://github.com/oraios/serena",
+    actionLabel: "Buka repo GitHub",
+    description: "Toolkit coding agent berbasis Language Server Protocol (LSP) & MCP untuk membaca dan mengedit kode pada level simbol secara presisi dan hemat token."
+  },
+  {
+    id: "tiktok-viral-hooks",
+    featured: false,
+    episode: "Video Robo #8 · Robo Retro",
+    category: "Konten & Retensi",
+    title: "tiktok-viral-hooks",
+    subtitle: "shixinzhang/tiktok-viral-hooks",
+    url: "https://github.com/shixinzhang/tiktok-viral-hooks",
+    actionLabel: "Buka repo GitHub",
+    description: "Dataset dan kerangka analisis hook 3 detik pertama untuk video pendek (TikTok, Reels, Shorts) guna meningkatkan retensi awal penonton."
+  },
+  {
+    id: "repomix",
+    featured: false,
+    episode: "Video Robo #6",
+    category: "Hemat Token & Review",
+    title: "Repomix",
+    subtitle: "yamadashy/repomix",
+    url: "https://github.com/yamadashy/repomix",
+    actionLabel: "Buka repo GitHub",
+    description: "Mengemas seluruh repository atau codebase menjadi satu file (XML/Markdown/Plain Text) yang rapi dan ramah konteks LLM.",
+    command: "npx repomix"
+  },
+  {
+    id: "firecrawl",
+    featured: false,
+    episode: "Video Robo #4",
+    category: "AI Agent & Otomasi",
+    title: "Firecrawl",
+    subtitle: "firecrawl/firecrawl",
+    url: "https://github.com/firecrawl/firecrawl",
+    actionLabel: "Buka repo GitHub",
+    description: "API dan crawler open-source untuk mengubah website dinamis menjadi Markdown atau data terstruktur yang siap dikonsumsi LLM/RAG."
+  },
+  {
+    id: "context7",
+    featured: false,
+    episode: "Video Robo #2",
+    category: "Claude Code & Workflow",
+    title: "Context7",
+    subtitle: "upstash/context7",
+    url: "https://github.com/upstash/context7",
+    actionLabel: "Buka repo GitHub",
+    description: "Server MCP dari Upstash yang menyuntikkan dokumentasi library dan API versi terbaru secara real-time langsung ke prompt AI coding."
+  },
+  {
+    id: "hindsight",
+    featured: false,
+    episode: "Video Robo #1 · 3 Repo Agent",
+    category: "AI Agent & Gateway",
+    title: "Hindsight",
+    subtitle: "hindsightai/hindsight",
+    url: "https://github.com/hindsightai/hindsight",
+    actionLabel: "Buka repo GitHub",
+    description: "Sistem memori adaptif yang menyimpan pengalaman dan membentuk pola pikir agent agar makin pintar dari waktu ke waktu.",
+    command: "npx skills add hindsightai/hindsight --skill hindsight-docs"
+  },
+  {
+    id: "sellbird",
+    featured: false,
+    episode: "Video Robo #1 · 3 Repo Agent",
+    category: "AI Agent & Otomasi",
+    title: "Sellbird",
+    subtitle: "ethanplusai/sellbird",
+    url: "https://github.com/ethanplusai/sellbird",
+    actionLabel: "Buka repo GitHub",
+    description: "Platform sales outbound otomatis yang berjalan langsung menggunakan langganan Claude atau ChatGPT yang sudah dimiliki.",
+    command: "git clone https://github.com/ethanplusai/sellbird.git"
+  },
+  {
+    id: "archify",
+    featured: false,
+    episode: "Video Robo #1 · 3 Repo Agent",
+    category: "Design with AI",
+    title: "Archify",
+    subtitle: "tt-a1i/archify",
+    url: "https://github.com/tt-a1i/archify",
+    actionLabel: "Buka repo GitHub",
+    description: "Menyulap ide, rencana, atau arsitektur codebase menjadi 10 jenis diagram interaktif HTML.",
+    command: "npx skills add archify.si --skill archify"
   }
 ];
